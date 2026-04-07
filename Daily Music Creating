@@ -1,0 +1,100 @@
+import time
+
+genres = {
+    "ℍ𝕚𝕡-ℍ𝕠𝕡",
+    "𝕋𝕣𝕒𝕡",
+    "𝔼𝔻𝕄",
+    "𝕋𝕖𝕔𝕙𝕟𝕠",
+    "ℍ𝕠𝕦𝕤𝕖",
+    "𝔻𝕣𝕦𝕞 𝕒𝕟𝕕 𝔹𝕒𝕤𝕤",
+    "𝔻𝕦𝕓𝕤𝕥𝕖𝕡",
+    "𝔼𝕝𝕖𝕔𝕥𝕣𝕠𝕟𝕚𝕔",
+    "𝕁𝕒𝕫𝕫",
+    "ℝ𝕠𝕔𝕜",
+    "ℂ𝕠𝕦𝕟𝕥𝕣𝕪",
+    "𝔽𝕝𝕒𝕞𝕖𝕟𝕔𝕠",
+    "ℂ𝕝𝕒𝕤𝕤𝕚𝕔𝕒𝕝",
+    "ℝ𝕖𝕘𝕘𝕒𝕖𝕥𝕠𝕟",
+    "𝔽𝕦𝕟𝕜",
+    "𝔻𝕚𝕤𝕔𝕠",
+    "ℙ𝕦𝕟𝕜",
+    "ℙ𝕠𝕡",
+    "𝔹𝕖𝕒𝕥𝕓𝕠𝕩",
+    "𝔸𝕞𝕓𝕚𝕖𝕟𝕥",
+    "ℙ𝕙𝕠𝕟𝕜",
+    "𝕆𝕥𝕙𝕖𝕣 (𝕎𝕚𝕝𝕕𝕔𝕒𝕣𝕕)"
+}
+
+print("🅷🅴🅻🅻🅾 🆃🅷🅴🆁🅴.")
+time.sleep(1.5)
+print("🆃🅷🅸🆂 🅸🆂 🅰 🅻🅸🆂🆃 🅾🅵 🆆🅷🅰🆃 🅼🆄🆂🅸🅲 🆃🅾 🅳🅾 🅵🅾🆁 10 🅳🅰🆈🆂. 🅸🅽🅿🆄🆃 🆈🅾🆄🆁 🅰🅽🆂🆆🅴🆁🆂.")
+time.sleep(3)
+print("🅳🅰🆈 1: 🅸🅽🅿🆄🆃 🆃🅷🅴 🅶🅴🅽🆁🅴 🅱🅰🆂🅴🅳 🅾🅽 🆃🅷🅴 🅻🅸🆂🆃.")
+print(genres)
+day1 = input("> ", )
+print("🅳🅰🆈 2: 🅸🅽🅿🆄🆃 🆃🅷🅴 🅼🅰🅸🅽 🅸🅽🆂🆃🆁🆄🅼🅴🅽🆃.")
+day2 = input("> ", )
+print("🅳🅰🆈 3: 🅸🅽🅿🆄🆃 🅰🅽 🅾🅱🅹🅴🅲🆃 🆃🅾 🅼🅰🅺🅴 🅼🆄🆂🅸🅲 🆆🅸🆃🅷.")
+day3 = input("> ", )
+print("🅳🅰🆈 4: 🅸🅽🅿🆄🆃 🅰 🆂🅾🅽🅶 🅵🆁🅾🅼 🅰🅽 🅴🆂🆃🅰🅱🅻🅸🆂🅷🅴🅳 🅰🆁🆃🅸🆂🆃 🆃🅾 🅰🆃🆃🅴🅼🅿🆃 🆃🅾 🅸🅼🅸🆃🅰🆃🅴 🅸🆃.")
+day4 = input("> ", )
+print("🅳🅰🆈 5: 🅸🅽🅿🆄🆃 🅰 🆂🅵🆇 🆃🅾 🆃🆁🆈 🆃🅾 🅼🅰🅺🅴 🅰 🅱🅴🅰🆃 🆆🅸🆃🅷 🆃🅷🅰🆃 🆂🅵🆇 (🅰🆂 🅼🆄🅲🅷 🅰🆂 🅿🅾🆂🆂🅸🅱🅻🅴).")
+day5 = input("> ", )
+print("🅳🅰🆈 6: 🅸🅽🅿🆄🆃 🅰 🅵🅴🅴🅻🅸🅽🅶.")
+day6 = input("> ", )
+print("🅳🅰🆈 7: 🅸🅽🅿🆄🆃 🅰 🆃🅴🅲🅷🅽🅸🅲🅰🅻 🆃🅴🆁🅼 🆄🆂🅴🅳 🅸🅽 🅼🆄🆂🅸🅲.")
+day7 = input("> ", )
+print("🅳🅰🆈 8: 🅸🅽🅿🆄🆃 🅰 🅻🅴🅽🅶🆃🅷 🅸🅽 🅼🅸🅽🆄🆃🅴🆂. (1:00-10:00)")
+day8 = input("> ", )
+print("🅳🅰🆈 9: 🅸🅽🅿🆄🆃 🅰🅽 🅰🅽🅽🅾🆈🅸🅽🅶 🆂🅾🆄🅽🅳 🆃🅾 🅸🅽🅲🅾🆁🅿🅾🆁🅰🆃🅴 🅸🅽 🆃🅷🅴 🆂🅾🅽🅶.")
+day9 = input("> ", )
+print("🅳🅰🆈 10: 🅸🅽🅿🆄🆃 🅰🅽🆈🆃🅷🅸🅽🅶 🆃🅾 🅱🅴 🆄🆂🅴🅳 🅰🆂 🅰 🆂🅰🅼🅿🅻🅴.")
+day10 = input("> ", )
+print("🆆🅰🅸🆃 🅰 🆂🅴🅲🅾🅽🅳.")
+time.sleep(1)
+print("🅲🅰🅻🅲🆄🅻🅰🆃🅸🅽🅶")
+time.sleep(.5)
+print(".")
+time.sleep(.5)
+print(".")
+time.sleep(.5)
+print(".")
+time.sleep(1)
+print("🅵🆁🅾🅼 🅳🅰🆈 1 🆃🅾 🅳🅰🆈 10, 🅸 🅷🅰🆅🅴 🆃🅾 🅼🅰🅺🅴 🅾🅽🅴 🆂🅾🅽🅶 🆆🅸🆃🅷/🅵🅾🆁:")
+print("🅳🅰🆈 1: ",day1)
+time.sleep(.5)
+print("🅳🅰🆈 2: ",day2)
+time.sleep(.5)
+print("🅳🅰🆈 3: ",day3)
+time.sleep(.5)
+print("🅳🅰🆈 4: ",day4)
+time.sleep(.5)
+print("🅳🅰🆈 5: ",day5)
+time.sleep(.5)
+print("🅳🅰🆈 6: ",day6)
+time.sleep(.5)
+print("🅳🅰🆈 7: ",day7)
+time.sleep(.5)
+print("🅳🅰🆈 8: ",day8)
+time.sleep(.5)
+print("🅳🅰🆈 9: ",day9)
+time.sleep(.5)
+print("🅳🅰🆈 10: ",day10)
+time.sleep(2)
+print("🆃🅷🅰🅽🅺 🆈🅾🆄. 🅷🅰🆅🅴 🅰 🅶🆁🅴🅰🆃 🅳🅰🆈.")
+
+def file(filename):
+    f = open(filename,"w")
+    f.write(f"Day 1: {day1}\n")
+    f.write(f"Day 2: {day2}\n")
+    f.write(f"Day 3: {day3}\n")
+    f.write(f"Day 4: {day4}\n")
+    f.write(f"Day 5: {day5}\n")
+    f.write(f"Day 6: {day6}\n")
+    f.write(f"Day 7: {day7}\n")
+    f.write(f"Day 8: {day8}\n")
+    f.write(f"Day 9: {day9}\n")
+    f.write(f"Day 10: {day10}\n")
+    f.close()
+
+file("Daily_music_creating.txt")
